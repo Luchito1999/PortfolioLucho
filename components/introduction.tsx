@@ -7,7 +7,7 @@ const Introduction = () => {
     return (
         <div className='<-20 w-full bg-darkBg/60'>
             <div className='z-20 grid items-center h-full p-6 py-20 md:py-0 md:grid-cols-2'>
-            <Image src="/home-4.png" priority width="800" height="800" alt="Profile pic" />
+            <Image src="/home-6.png" priority width="650" height="650" alt="Profile pic" />
             <div className="flex flex-col justify-center max-w-md">
                 <h1 className="mb-5 text-2xl leading-tight text-center md:text-left md:text-4xl md:mb-10"> 
                     
@@ -36,7 +36,7 @@ const Introduction = () => {
                 </p>
                 <div className='flex items-center justify-center gap-3 md:justify-start md:gap-10'>
                     <Link 
-                    href="/projects" 
+                    href="/portfolio" 
                     className='px-3 py-2 transition-all border-2 cursor-pointer text-md w-fit rounded-xl hover:shadow-xl hover:shadow-white/50'>
                         Ver proyectos
                     </Link>

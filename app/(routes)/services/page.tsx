@@ -17,7 +17,6 @@ const ServicesPage = () => {
                 <p className="mb-3 text-xl text-gray-300">Ofrezco servicios de desarrollo web frontend expecializados en la creación de sitiow web y aplicaciones atractivas y funcionales. Utilizando las últimas tecnologias, como HTML, CSS y JavaScript, diseño de interfaces de usuario intruitivas y responsivas que reflejan la identidad de marca de mis clientes y mejoran su presencia en línea. </p>
                 <button className="px-3 py-2 rounded-lg bg-[#f5741c] hover:bg-[#f5741c]/65">Contáctate conmigo</button>
             </div>
-            {/*SLIDER*/}
             <div>
                 <SliderServices/>
             </div>
